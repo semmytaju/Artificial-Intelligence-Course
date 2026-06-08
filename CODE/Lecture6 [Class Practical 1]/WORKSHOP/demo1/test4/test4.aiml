@@ -1,0 +1,10 @@
+<aiml>
+    <category>
+        <pattern>HI YOU</pattern>
+        <template>Halo juga students.</template>
+    </category>
+    <category>
+        <pattern>SIAPA NAMA KAMU</pattern>
+        <template>Nama saya Jarvis.</template>
+    </category>
+</aiml>
